@@ -1,0 +1,221 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    height: 40px;
+    width: 100%;
+    display: flex;
+}
+
+
+.logo {
+    height: inherit;
+    width: 20%;
+    background-color: black;
+    color: white;
+    font-size: 30px;
+    font-weight: 800;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+
+}
+
+.sec1 {
+    height: inherit;
+    width: 35%;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+.sec2 {
+    height: inherit;
+    width: 15%;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.sec3 {
+    height: inherit;
+    width: 30%;
+    background-color: blue;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-right: 60px;
+}
+
+.dv1 {
+    color: gray;
+    align-items: center;
+    height: 40px;
+    width: 100%;
+    display: flex;
+
+}
+
+.sec4 {
+    height: inherit;
+    width: 70%;
+    justify-content: space-evenly;
+    padding-left: 100px;
+    display: flex;
+    align-items: center;
+}
+
+.sec5 {
+    height: inherit;
+    width: 30%;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+}
+
+.best {
+    height: 500px;
+    width: 100%;
+    display: flex;
+    background-color: rgb(35, 50, 69);
+}
+
+.shoe {
+    height: inherit;
+    width: 50%;
+    background-image: url(shoe.png);
+    background-size: cover;
+    background-position: center;
+
+}
+
+.content {
+    padding-left: 70px;
+    height: inherit;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    align-items: center;
+}
+
+.heading {
+    font-size: 40px;
+    font-weight: 700;
+    display: flex;
+    padding-left: 30px;
+}
+
+.heading1 {
+    font-size: 40px;
+    font-weight: 700;
+    display: flex;
+    padding-left: 100px;
+    margin-bottom: 10px;
+}
+
+.detail {
+    font-size: 20px;
+    color: gray;
+    display: flex;
+    padding-left: 90px;
+}
+
+button {
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: rgb(35, 50, 69);
+    color: white;
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-left: 100px;
+
+    border: 3px solid blue;
+}
+
+.main2 {
+    height: 570px;
+    width: 100%;
+    display: flex;
+    margin-top: 50px;
+    align-items: center;
+    flex-direction: column;
+}
+.shoe3{
+    height: 500px;
+    width: 80%;
+    justify-content: center;
+    
+    display: flex;
+}
+.card{
+    height: inherit;
+    width: 33%;
+    display: flex;
+    flex-direction: column;
+    
+}
+.shoeback{
+    background-image: url(shoe.png);
+    height: 50%;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+}
+.sname{
+    margin-top: 25px;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: 700;
+    display: flex;
+}
+.des{
+    margin-top: 15px;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    color: gray;
+    display: flex;
+}
+.price{
+    margin-top: 15px;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 900;
+    color: darkblue;
+    display: flex;
+}
+.lastbar{
+    height: 50px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+@media screen (min-width:320px) and (max-width:480px){ 
+    nav{
+        width: 100%;
+    }
+    
+}
